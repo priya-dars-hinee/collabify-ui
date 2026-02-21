@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.controls {
+  padding: 15px;
+  text-align: center;
+}
+
+.controls input {
+  padding: 10px;
+  width: 250px;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #fff;
+  width: 280px;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.skill {
+  display: inline-block;
+  background: #205e13;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin: 3px;
+  font-size: 12px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px;
+  width: 100%;
+  border: none;
+  background: #15b3e3;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: gray;
+}
